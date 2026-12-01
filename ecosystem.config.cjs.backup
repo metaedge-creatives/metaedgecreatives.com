@@ -1,0 +1,12 @@
+module.exports = {
+  apps: [{
+    name: "metaedge",
+    script: "dist/index.cjs",
+    env: {
+      NODE_ENV: "production",
+      PORT: 5000,
+      TURNSTILE_SECRET_KEY: "0x4AAAAAACaIQ33Acn-FG2ek-QcG6ZedpUI",
+      RESEND_API_KEY: "re_rdKaryzp_9gFvgwoNAtWjJnupQrqDm9Jw"
+    }
+  }]
+};
